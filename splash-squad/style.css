@@ -1,0 +1,104 @@
+:root {
+  color-scheme: light;
+  --ink: #102f50;
+  --text: #304e69;
+  --blue: #085693;
+  --line: #d7e7ef;
+  --display: ui-rounded, "Avenir Next", "Trebuchet MS", system-ui, sans-serif;
+}
+* { box-sizing: border-box }
+html { scroll-padding-top: 1.5rem }
+body {
+  margin: 0;
+  color: var(--text);
+  background: white;
+  font: 1.0625rem/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2, strong, summary, .brand, nav, .cta { color: var(--ink); font-family: var(--display); }
+h1, h2 { font-weight: 900; letter-spacing: -.035em; text-wrap: balance; line-height: 1.1; margin: 0 }
+h1 { font-size: clamp(2.8rem, 5.5vw, 4.3rem) }
+h2 { font-size: clamp(1.65rem, 3vw, 2.05rem) }
+a { color: var(--blue); text-underline-offset: .2em; text-decoration-thickness: .09em; overflow-wrap: anywhere }
+a:hover { color: #943947 }
+a:focus-visible, summary:focus-visible { outline: .2rem solid #a5374d; outline-offset: .3rem; border-radius: .25rem }
+img { display: block }
+.wrap { width: min(66rem, 90%); margin-inline: auto }
+.skip { position: absolute; top: 0; left: -100vw; background: #fff; padding: 1rem; z-index: 10 }
+.skip:focus { left: 1rem }
+header { background: #eefbff }
+.nav, .brand, .nav nav, footer .wrap { display: flex; align-items: center }
+.nav, footer .wrap { justify-content: space-between; gap: 1rem }
+.nav { padding-block: 1.25rem }
+.brand { gap: .8rem; line-height: 1.15; text-decoration: none; font-size: 1.3rem; letter-spacing: -.035em; font-weight: 900 }
+.brand img { border-radius: 24%; box-shadow: 0 .12rem .25rem #18457423 }
+.brand small { display: block; font-weight: 680; font-size: .92rem; letter-spacing: .005em; color: #355e79; margin-top: .2rem }
+.nav nav { gap: clamp(1rem, 4vw, 2.2rem); font-size: 1rem; font-weight: 750 }
+.nav nav a { padding-block: .65rem; color: var(--ink); text-decoration: none }
+.nav nav a:is([aria-current], :hover) { text-decoration: underline; text-decoration-color: #d93555; text-decoration-thickness: .18rem; text-underline-offset: .42rem }
+.sea { background: linear-gradient(#eefbff, #b9eeff 78%, #91e0fc); position: relative }
+.hero { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 2rem 4.5rem }
+.intro { width: 55%; z-index: 1 }
+.intro p { margin: 1rem 0 1.65rem; max-width: 27em; color: #254a68; font-size: clamp(1.08rem, 2vw, 1.25rem); line-height: 1.52 }
+.cta { display: inline-block; color: white; background: #0b528f; font-weight: 800; text-decoration: none; padding: .7rem 1.35rem; border-radius: 1rem; box-shadow: 0 .23rem #083961 }
+.cta:hover { background: #083961; color: white }
+.cast { position: relative; width: 43%; max-width: 27rem; aspect-ratio: 1.47; margin-bottom: -1.5rem }
+.cast img { position: absolute; height: auto }
+.cast::before { content: ""; display: block; position: absolute; background: #45b5df70; border-radius: 50%; width: 80%; height: 11%; bottom: 3%; left: 12% }
+.bunny { width: 51%; right: 6%; bottom: 0; transform: rotate(7deg) }
+.fox { width: 42%; bottom: 0; left: 6%; transform: rotate(-5deg) }
+.balloon { width: 22%; top: -4%; left: 22%; transform: rotate(-16deg) }
+.bubble.a { width: 12%; top: 8%; right: 0 }
+.bubble.b { width: 8%; top: 35%; left: 1% }
+.star { width: 8%; top: 20%; left: 45%; transform: rotate(8deg) }
+.waves { display: block; width: 100%; height: 2.6rem; position: absolute; left: 0; bottom: -1px }
+.guide { display: grid; grid-template-columns: minmax(12rem,1fr) minmax(0,3fr); gap: 7%; padding-block: clamp(2.5rem, 6vw, 4rem) 4.5rem }
+.topics { display: flex; flex-direction: column; align-items: flex-start; align-self: start; position: sticky; top: 2rem; font-size: 1rem; font-weight: 700 }
+.topics a { padding-block: .5rem; text-decoration: none }
+.topics a:hover { text-decoration: underline }
+.answers section + section { margin-top: 3.5rem }
+.answers h2 { margin-bottom: 1.1rem }
+details { border-bottom: 1px solid var(--line) }
+summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; padding: 1.18rem 0; gap: 1rem; line-height: 1.4; font-weight: 775; font-size: 1.16rem }
+summary::-webkit-details-marker { display: none }
+summary::after { content: ""; flex: none; width: .64rem; height: .64rem; border: solid #186493; border-width: 0 .14rem .14rem 0; transform: translate(-.25rem,-.15rem) rotate(45deg) }
+details[open] summary::after { transform: translate(-.25rem,.2rem) rotate(225deg) }
+summary:hover { color: var(--blue) }
+details p, details ol { margin: 0 1.5rem 1.2rem 0 }
+ol { padding-left: 1.55rem }
+li { margin-bottom: .65rem; padding-left: .2rem }
+li::marker { color: var(--blue); font-weight: bold }
+.contact { border-radius: 1.2rem; background: #f0faff; padding: clamp(1.3rem, 4vw, 2rem) }
+.contact p { margin: .7rem 0 }
+.contact a { font-weight: bold }
+.policy article { width: min(44rem,90%); margin: 0 auto; padding-block: clamp(2.5rem,6vw,5rem) }
+.policy h1 { font-size: clamp(2.4rem, 6vw, 3.7rem) }
+.policy .date { color: #496580; margin-block: .7rem 2rem; font-size: .96rem }
+.lead { font-size: 1.23rem; line-height: 1.55; color: var(--ink) }
+.policy h2 { margin-top: 2.6rem; font-size: 1.6rem }
+.policy p { margin-block: 1rem }
+footer { background: #eefbff; font-size: .95rem }
+footer .wrap { padding-block: 1.5rem; flex-wrap: wrap }
+@media (max-width: 48rem) {
+  .hero { padding-block: 2.4rem 4rem }
+  .cast { width: 42% }
+  .guide { display: block; padding-top: 1.4rem }
+  .topics { flex-direction: row; position: static; gap: 0 1.3rem; flex-wrap: wrap; margin-bottom: 2rem }
+  details p, details ol { margin-right: 0 }
+}
+@media (max-width: 38rem) {
+  .nav { padding-block: 1rem }
+  .brand { font-size: 1.05rem; gap: .52rem }
+  .brand img { width: 2.6rem; height: 2.6rem }
+  .brand small { font-size: .82rem }
+  .nav nav { font-size: .925rem; gap: .9rem }
+  .hero { flex-direction: column; padding-block: 1.6rem 2.5rem; gap: 1.8rem }
+  .intro { width: 100% }
+  .cast { width: min(78%,18rem); align-self: center; margin: 0 }
+  .waves { height: 1.7rem }
+  .topics { column-gap: 1.2rem }
+}
+@media (max-width: 22rem) {
+  .nav { align-items: flex-start; flex-direction: column; gap: .3rem }
+  .nav nav { gap: 1.5rem }
+}
